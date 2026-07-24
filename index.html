@@ -1,37 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        
-        <link rel="stylesheet" href="css/style.css">
-        <title> personal website</title>
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eyerusalem Wondimu | Personal Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
 <body>
-   <nav class="navbar">
-     <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="profil.html">Profile</a></li>
-        <li><a href="education.html">Education</a></li>
-        <li><a href="about me.html">About Me</a></li>
-        <li><a href="contact me.html">Contact Me</a></li>
-</ul>
- </nav>
-<section id="home">
-    <h1 class="heading">HI</Basefont></h1>
-    <h1 class="heading">EYERUSALEM WONDIMU </h1>
-    <br><br>
-    <P> AND THIS IS MY WEBSITE </P>
-</section>
-<footer class="footer">
-  <div class="footer-container">
-    <p>Connect with me:</p>
-    <div class="social-icons">
-      <a href="https://instagram.com/nolawit_ey" target="_blank">Instagram</a>
-      <a href="https://t.me/@Nolawit32" target="_blank">Telegram</a>
-      <a href="mailto:eyerualemnolawit@gmail.com">Email</a>
-    </div>
-    <p class="footer-note">© 2025 Eyerusalem Wondimu. All rights reserved.</p>
-  </div>
-</footer>
 
+  <nav class="navbar">
+    <div class="nav-inner">
+      <span class="nav-brand">Eyerusalem Wondimu</span>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="contact.html">Contact Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home">
+    <!---- <p class="eyebrow">Welcome</p> */-->
+    <h1 class="heading">Eyerusalem Wondimu</h1>
+    <p class="subheading">Software Engineering Student passionate about technology, learning, and building for the future.</p>
+    <div class="btn-row">
+      <a href="about.html" class="btn btn-primary">About Me</a>
+      <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <p>Connect with me:</p>
+      <div class="social-icons">
+        <a href="https://instagram.com/nolawit_ey" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://t.me/nolawit_ey" target="_blank" rel="noopener">Telegram</a>
+        <a href="mailto:eyerusalemnolawit@gmail.com">Email</a>
+      </div>
+      <p class="footer-note">&copy; <span id="year"></span> Eyerusalem Wondimu. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
