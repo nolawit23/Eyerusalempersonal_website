@@ -195,16 +195,6 @@ h1, h2, h3, .nav-brand, .footer-name {
   padding: 86px max(24px, calc((100vw - var(--max-width)) / 2)) 105px;
   color: var(--paper);
   background-color: var(--navy);
-  background-image: linear-gradient(rgba(107, 145, 189, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(107, 145, 189, 0.07) 1px, transparent 1px);
-  background-size: 52px 52px;
-}
-
-.home-hero::before {
-  position: absolute;
-  inset: 0;
-  content: "";
-  pointer-events: none;
-  background: linear-gradient(90deg, rgba(16, 29, 50, 0.08), var(--navy) 92%);
 }
 
 .hero-copy, .hero-visual {
@@ -343,24 +333,25 @@ h1, h2, h3, .nav-brand, .footer-name {
 
 .hero-visual {
   width: min(100%, 390px);
-  justify-self: center;
+  justify-self: end;
+  margin-right: 8px;
 }
 
 .portrait-frame {
   position: relative;
-  padding: 12px;
-  background: rgba(204, 226, 249, 0.12);
-  border: 1px solid rgba(204, 226, 249, 0.24);
-  border-radius: 7px;
-  box-shadow: 18px 18px 0 rgba(68, 129, 193, 0.19);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: transparent;
 }
 
 .portrait-frame img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 100%;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
-  object-position: center 38%;
-  border-radius: 3px;
+  object-position: center;
 }
 
 .portrait-caption {
@@ -815,18 +806,20 @@ h1, h2, h3, .nav-brand, .footer-name {
 }
 
 .about-portrait {
-  max-width: 360px;
-  padding: 11px;
-  background: #eaf2fa;
-  border: 1px solid var(--line);
-  border-radius: 6px;
+  position: relative;
+  width: min(100%, 390px);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
 }
 
 .about-portrait img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 100%;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
-  border-radius: 3px;
+  object-position: center;
 }
 
 .about-copy h2 {
@@ -1094,6 +1087,8 @@ h1, h2, h3, .nav-brand, .footer-name {
 
   .hero-visual {
     width: min(78%, 350px);
+    justify-self: center;
+    margin-right: 0;
   }
 
   .scroll-cue {
@@ -1126,7 +1121,7 @@ h1, h2, h3, .nav-brand, .footer-name {
   }
 
   .about-portrait {
-    width: min(78%, 330px);
+    width: min(78%, 350px);
     justify-self: center;
   }
 
@@ -1176,6 +1171,10 @@ h1, h2, h3, .nav-brand, .footer-name {
   }
 
   .hero-visual {
+    width: min(86%, 310px);
+  }
+
+  .about-portrait {
     width: min(86%, 310px);
   }
 
