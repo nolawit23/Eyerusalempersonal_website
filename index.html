@@ -3,49 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eyerusalem Wondimu | Personal Website</title>
+  <meta name="description" content="Eyerusalem Wondimu is a software engineer, frontend developer, and data analyst based in Addis Ababa, Ethiopia.">
+  <meta name="theme-color" content="#101d32">
+  <title>Eyerusalem Wondimu | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-
-  <nav class="navbar">
-    <div class="nav-inner">
-      <span class="nav-brand">Eyerusalem Wondimu</span>
-      <button class="nav-toggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="profile.html">Profile</a></li>
-        <li><a href="education.html">Education</a></li>
-        <li><a href="about.html">About Me</a></li>
-        <li><a href="contact.html">Contact Me</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <section id="home">
-    <!---- <p class="eyebrow">Welcome</p> */-->
-    <h1 class="heading">Eyerusalem Wondimu</h1>
-    <p class="subheading">Software Engineering Student passionate about technology, learning, and building for the future.</p>
-    <div class="btn-row">
-      <a href="about.html" class="btn btn-primary">About Me</a>
-      <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="footer-container">
-      <p>Connect with me:</p>
-      <div class="social-icons">
-        <a href="https://instagram.com/nolawit_ey" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://t.me/nolawit_ey" target="_blank" rel="noopener">Telegram</a>
-        <a href="mailto:eyerusalemnolawit@gmail.com">Email</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav-inner" aria-label="Main navigation">
+    <a class="nav-brand" href="index.html" aria-label="Eyerusalem Wondimu home"><span class="brand-mark">EW</span><span>Eyerusalem Wondimu</span></a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu"><span></span><span></span></button>
+    <ul class="nav-menu" id="primary-menu"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="profile.html">Profile</a></li><li><a href="education.html">Education</a></li><li><a href="about.html">About Me</a></li><li><a href="contact.html">Contact</a></li></ul>
+  </nav></header>
+  <main id="main">
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span class="status-dot"></span> Software engineering · Addis Ababa, Ethiopia</p><h1 id="hero-title">Eyerusalem<br><span>Wondimu</span></h1><p class="hero-roles">Software Engineer <span>/</span> Frontend Developer <span>/</span> Data Analyst</p><p class="hero-summary">I build practical software experiences and use data to make complex information easier to understand. I am interested in thoughtful frontend work, analytics, and technology that solves real problems.</p>
+        <div class="button-row"><a class="button button-primary" href="profile.html#projects">View My Projects <span aria-hidden="true">&rarr;</span></a><a class="button button-outline" href="files/Eyerusalem_Wondimu_CV.pdf" download>Download CV <span aria-hidden="true">&darr;</span></a></div>
+        <div class="hero-socials" aria-label="Social profiles"><a href="https://github.com/nolawit23" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">&nearr;</span></a><a href="https://www.linkedin.com/in/eyerusalem-wondimu-137989279/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&nearr;</span></a></div>
       </div>
-      <p class="footer-note">&copy; <span id="year"></span> Eyerusalem Wondimu. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="js/main.js"></script>
+      <div class="hero-visual"><div class="portrait-frame"><img src="images/profile-photo.jpg" alt="Portrait of Eyerusalem Wondimu" fetchpriority="high" width="640" height="800"></div><div class="portrait-caption"><span class="caption-line"></span><span>Curious by nature. Practical by design.</span></div></div>
+      <a class="scroll-cue" href="#welcome"><span aria-hidden="true">&darr;</span> Explore</a>
+    </section>
+    <section class="welcome-section" id="welcome" aria-labelledby="welcome-title"><div class="section-inner welcome-layout"><div><p class="eyebrow eyebrow-blue">Welcome</p><h2 id="welcome-title">Technology with a<br>human point of view.</h2></div><div class="welcome-copy"><p>My work and learning bring together software engineering, frontend development, and data analytics. I enjoy turning ideas into useful interfaces, exploring what data can reveal, and learning from each project along the way.</p><a class="text-link" href="about.html">A little more about me <span aria-hidden="true">&rarr;</span></a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><a class="footer-name" href="index.html">Eyerusalem Wondimu</a><p>Software Engineer · Frontend Developer · Data Analyst</p><div class="footer-links"><a href="https://github.com/nolawit23" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/eyerusalem-wondimu-137989279/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:eyerusalemnolawit@gmail.com">Email</a></div><p class="copyright">&copy; <span data-year></span> Eyerusalem Wondimu</p></div></footer>
 </body>
 </html>
